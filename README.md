@@ -1,5 +1,7 @@
 # ManaPool Catalogue Editor
 
+> **This repository is archived.** I no longer maintain this version. You can still read, fork and use the code under the MIT License.
+
 Desktop app for viewing and editing **Manapool** CSV inventory files before upload. Built with **PySide6** (Qt) and **pandas**.
 
 ## Requirements
@@ -73,3 +75,7 @@ python3 run_catalogue_editor.py
 | `src/pandas_model.py` | Table model backed by a DataFrame |
 | `src/filter_*.py` | Filter UI and rule evaluation |
 | `src/column_options.py` | Column metadata and choices |
+
+## License
+
+[MIT](LICENSE)
